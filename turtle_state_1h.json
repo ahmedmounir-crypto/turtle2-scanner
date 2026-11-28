@@ -822,10 +822,10 @@
     "entry_swrsi": 70.10259184363292
   },
   "AVNT/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.06003,
-    "entry_time": "2026-11-26 01:00:00",
-    "entry_swrsi": 78.87825416832115
+    "dir": "long",
+    "entry_price": 0.05752,
+    "entry_time": "2026-11-28 18:00:00",
+    "entry_swrsi": 22.343482153656673
   },
   "PAXG/USDT|1h": {
     "dir": "long",
@@ -2298,10 +2298,10 @@
     "entry_swrsi": 28.47802651682415
   },
   "CP/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.0065,
-    "entry_time": "2026-11-22 12:00:00",
-    "entry_swrsi": 71.34976463880636
+    "dir": "long",
+    "entry_price": 0.00542,
+    "entry_time": "2026-11-28 18:00:00",
+    "entry_swrsi": 30.28160798231673
   },
   "DORA/USDT|1h": {
     "dir": "long",
@@ -2520,10 +2520,10 @@
     "entry_swrsi": 72.08365649250278
   },
   "XTMF/USDT|1h": {
-    "dir": "short",
-    "entry_price": 27.56,
-    "entry_time": "2026-11-16 10:00:00",
-    "entry_swrsi": 78.39288235533414
+    "dir": "long",
+    "entry_price": 29.1,
+    "entry_time": "2026-11-28 18:00:00",
+    "entry_swrsi": 37.84334655784436
   },
   "XUVXY/USDT|1h": {
     "dir": "short",
