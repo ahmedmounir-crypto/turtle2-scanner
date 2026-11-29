@@ -2028,10 +2028,10 @@
     "entry_swrsi": 24.026270248915843
   },
   "XXIAOMI/USDT|1h": {
-    "dir": "long",
-    "entry_price": 3.465,
-    "entry_time": "2026-11-20 22:00:00",
-    "entry_swrsi": 27.192868822248833
+    "dir": "short",
+    "entry_price": 3.577,
+    "entry_time": "2026-11-29 15:00:00",
+    "entry_swrsi": 74.20698297474928
   },
   "GMX/USDT|1h": {
     "dir": "long",
@@ -2896,5 +2896,11 @@
     "entry_price": 474.48,
     "entry_time": "2026-11-28 01:00:00",
     "entry_swrsi": 77.03166859762685
+  },
+  "XTLT/USDT|1h": {
+    "dir": "long",
+    "entry_price": 80.93,
+    "entry_time": "2026-11-29 15:00:00",
+    "entry_swrsi": 26.553286414098796
   }
 }
