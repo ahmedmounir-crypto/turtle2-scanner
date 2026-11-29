@@ -24,10 +24,10 @@
     "entry_swrsi": 21.295310858713048
   },
   "DOS/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.1834,
-    "entry_time": "2026-11-19 23:00:00",
-    "entry_swrsi": 77.45330364333462
+    "dir": "long",
+    "entry_price": 0.0703,
+    "entry_time": "2026-11-28 23:00:00",
+    "entry_swrsi": 25.643374017605684
   },
   "ETHFI/USDT|1h": {
     "dir": "long",
