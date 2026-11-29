@@ -504,10 +504,10 @@
     "entry_swrsi": 29.23782777544671
   },
   "FOGO/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.006493,
-    "entry_time": "2026-09-23 18:00:00",
-    "entry_swrsi": 20.33894452432154
+    "dir": "short",
+    "entry_price": 0.001578,
+    "entry_time": "2026-11-29 21:00:00",
+    "entry_swrsi": 78.43557240725022
   },
   "COMP/USDT|1h": {
     "dir": "long",
@@ -1002,10 +1002,10 @@
     "entry_swrsi": 21.6702764984524
   },
   "GOAT/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.01367,
-    "entry_time": "2026-10-18 20:00:00",
-    "entry_swrsi": 23.824691161448378
+    "dir": "short",
+    "entry_price": 0.01181,
+    "entry_time": "2026-11-29 21:00:00",
+    "entry_swrsi": 78.37038333251908
   },
   "KNC/USDT|1h": {
     "dir": "long",
@@ -1524,10 +1524,10 @@
     "entry_swrsi": 77.80046959340744
   },
   "XVRT/USDT|1h": {
-    "dir": "long",
-    "entry_price": 247.98,
-    "entry_time": "2026-09-24 04:00:00",
-    "entry_swrsi": 22.65522481046807
+    "dir": "short",
+    "entry_price": 179.38,
+    "entry_time": "2026-11-29 22:00:00",
+    "entry_swrsi": 79.53352116490201
   },
   "ACE/USDT|1h": {
     "dir": "long",
@@ -1890,10 +1890,10 @@
     "entry_swrsi": 59.06152916380051
   },
   "XSMCI/USDT|1h": {
-    "dir": "long",
-    "entry_price": 33.2,
-    "entry_time": "2026-10-29 23:00:00",
-    "entry_swrsi": 20.56636506873938
+    "dir": "short",
+    "entry_price": 23.97,
+    "entry_time": "2026-11-29 22:00:00",
+    "entry_swrsi": 65.71036595587525
   },
   "XWDC/USDT|1h": {
     "dir": "long",
@@ -2292,10 +2292,10 @@
     "entry_swrsi": 29.31130890798293
   },
   "DOOD/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.001426,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 28.47802651682415
+    "dir": "short",
+    "entry_price": 0.001344,
+    "entry_time": "2026-11-29 21:00:00",
+    "entry_swrsi": 77.34411834316282
   },
   "CP/USDT|1h": {
     "dir": "long",
@@ -2616,10 +2616,10 @@
     "entry_swrsi": 20.58021673509447
   },
   "XSQQQ/USDT|1h": {
-    "dir": "short",
-    "entry_price": 39.67,
-    "entry_time": "2026-10-29 23:00:00",
-    "entry_swrsi": 79.21840785403086
+    "dir": "long",
+    "entry_price": 45.42,
+    "entry_time": "2026-11-29 22:00:00",
+    "entry_swrsi": 28.44575858634629
   },
   "XDDOG/USDT|1h": {
     "dir": "long",
@@ -2628,10 +2628,10 @@
     "entry_swrsi": 40.972278741012815
   },
   "XPOET/USDT|1h": {
-    "dir": "long",
-    "entry_price": 4.368,
-    "entry_time": "2026-11-19 00:00:00",
-    "entry_swrsi": 32.184772797965024
+    "dir": "short",
+    "entry_price": 3.896,
+    "entry_time": "2026-11-29 22:00:00",
+    "entry_swrsi": 78.2513880444194
   },
   "XMRNA/USDT|1h": {
     "dir": "long",
