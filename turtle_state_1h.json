@@ -462,10 +462,10 @@
     "entry_swrsi": 74.71982147604633
   },
   "YB/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.0837,
-    "entry_time": "2026-09-13 12:00:00",
-    "entry_swrsi": 31.14736501154493
+    "dir": "short",
+    "entry_price": 0.06974,
+    "entry_time": "2026-11-30 03:00:00",
+    "entry_swrsi": 72.81157369191253
   },
   "ATOM/USDT|1h": {
     "dir": "long",
@@ -1842,10 +1842,10 @@
     "entry_swrsi": 21.70286900693665
   },
   "XBX/USDT|1h": {
-    "dir": "long",
-    "entry_price": 112.13,
-    "entry_time": "2026-11-21 02:00:00",
-    "entry_swrsi": 30.846999016760346
+    "dir": "short",
+    "entry_price": 122.62,
+    "entry_time": "2026-11-30 03:00:00",
+    "entry_swrsi": 49.61347816186717
   },
   "GRVT/USDT|1h": {
     "dir": "long",
