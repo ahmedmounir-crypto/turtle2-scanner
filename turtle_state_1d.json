@@ -546,10 +546,10 @@
     "entry_swrsi": 24.262182943721676
   },
   "TRX/USDT|1d": {
-    "dir": "short",
-    "entry_price": 0.33624,
-    "entry_time": "2026-08-25 00:00:00",
-    "entry_swrsi": 59.52681762498677
+    "dir": "long",
+    "entry_price": 0.29139,
+    "entry_time": "2026-12-02 00:00:00",
+    "entry_swrsi": 24.295836388420394
   },
   "WIF/USDT|1d": {
     "dir": "long",
