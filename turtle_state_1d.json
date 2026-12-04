@@ -1098,10 +1098,10 @@
     "entry_swrsi": 23.845201657278466
   },
   "SPACE/USDT|1d": {
-    "dir": "long",
-    "entry_price": 0.00395,
-    "entry_time": "2026-10-14 00:00:00",
-    "entry_swrsi": 20.51491554360256
+    "dir": "short",
+    "entry_price": 0.006113,
+    "entry_time": "2026-12-03 00:00:00",
+    "entry_swrsi": 79.10064727222525
   },
   "PARTI/USDT|1d": {
     "dir": "short",
@@ -1848,10 +1848,10 @@
     "entry_swrsi": 25.99224903238699
   },
   "MEME/USDT|1d": {
-    "dir": "long",
-    "entry_price": 0.0002914,
-    "entry_time": "2026-11-25 00:00:00",
-    "entry_swrsi": 22.53754032036593
+    "dir": "short",
+    "entry_price": 0.0004611,
+    "entry_time": "2026-12-03 00:00:00",
+    "entry_swrsi": 68.39212673282633
   },
   "TNSR/USDT|1d": {
     "dir": "long",
