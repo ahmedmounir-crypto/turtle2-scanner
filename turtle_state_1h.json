@@ -1884,10 +1884,10 @@
     "entry_swrsi": 53.27768611929086
   },
   "XCIEN/USDT|1h": {
-    "dir": "short",
-    "entry_price": 292.29,
-    "entry_time": "2026-11-11 22:00:00",
-    "entry_swrsi": 59.06152916380051
+    "dir": "long",
+    "entry_price": 278.66,
+    "entry_time": "2026-12-04 10:00:00",
+    "entry_swrsi": 23.711763143267376
   },
   "XSMCI/USDT|1h": {
     "dir": "short",
@@ -2376,10 +2376,10 @@
     "entry_swrsi": 21.75477454018729
   },
   "ORBS/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.006459,
-    "entry_time": "2026-11-17 11:00:00",
-    "entry_swrsi": 68.28756042257467
+    "dir": "long",
+    "entry_price": 0.005913,
+    "entry_time": "2026-12-04 10:00:00",
+    "entry_swrsi": 31.704599921349836
   },
   "RLUSD/USDT|1h": {
     "dir": "short",
