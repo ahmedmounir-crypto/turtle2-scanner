@@ -756,10 +756,10 @@
     "entry_swrsi": 26.926199802114585
   },
   "GALFT/USDT|1d": {
-    "dir": "long",
-    "entry_price": 0.8883,
-    "entry_time": "2026-09-11 00:00:00",
-    "entry_swrsi": 26.480573536539413
+    "dir": "short",
+    "entry_price": 0.8919,
+    "entry_time": "2026-12-04 00:00:00",
+    "entry_swrsi": 72.81477987697353
   },
   "MINA/USDT|1d": {
     "dir": "long",
@@ -1326,10 +1326,10 @@
     "entry_swrsi": 20.146561748931905
   },
   "XIBM/USDT|1d": {
-    "dir": "long",
-    "entry_price": 225.76,
-    "entry_time": "2026-11-20 00:00:00",
-    "entry_swrsi": 23.02590843336151
+    "dir": "short",
+    "entry_price": 269.58,
+    "entry_time": "2026-12-04 00:00:00",
+    "entry_swrsi": 76.74655020643353
   },
   "BLUR/USDT|1d": {
     "dir": "short",
