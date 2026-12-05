@@ -72,10 +72,10 @@
     "entry_swrsi": 30.380722383736863
   },
   "NES/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.226,
-    "entry_time": "2026-11-26 01:00:00",
-    "entry_swrsi": 70.28225143431008
+    "dir": "long",
+    "entry_price": 0.1913,
+    "entry_time": "2026-12-05 01:00:00",
+    "entry_swrsi": 24.33120555674118
   },
   "XGEV/USDT|1h": {
     "dir": "long",
@@ -1092,10 +1092,10 @@
     "entry_swrsi": 27.93787157146477
   },
   "MMT/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.1377,
-    "entry_time": "2026-09-17 13:00:00",
-    "entry_swrsi": 73.58475471333111
+    "dir": "long",
+    "entry_price": 0.0923,
+    "entry_time": "2026-12-05 01:00:00",
+    "entry_swrsi": 21.337872751451318
   },
   "AAVE/USDT|1h": {
     "dir": "long",
