@@ -1876,5 +1876,11 @@
     "entry_price": 0.005992,
     "entry_time": "2026-12-01 00:00:00",
     "entry_swrsi": 22.22752736487081
+  },
+  "KITE/USDT|1d": {
+    "dir": "long",
+    "entry_price": 0.09867,
+    "entry_time": "2026-12-05 00:00:00",
+    "entry_swrsi": 24.191302802689314
   }
 }
