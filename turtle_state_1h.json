@@ -888,10 +888,10 @@
     "entry_swrsi": 26.59540384937916
   },
   "SPACE/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.004049,
-    "entry_time": "2026-11-27 10:00:00",
-    "entry_swrsi": 64.7957399656905
+    "dir": "long",
+    "entry_price": 0.004292,
+    "entry_time": "2026-12-05 23:00:00",
+    "entry_swrsi": 21.531026665407328
   },
   "BRL1/USDT|1h": {
     "dir": "short",
