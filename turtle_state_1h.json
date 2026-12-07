@@ -468,10 +468,10 @@
     "entry_swrsi": 72.81157369191253
   },
   "ATOM/USDT|1h": {
-    "dir": "long",
-    "entry_price": 1.712,
-    "entry_time": "2026-10-07 05:00:00",
-    "entry_swrsi": 21.37104113275356
+    "dir": "short",
+    "entry_price": 1.06,
+    "entry_time": "2026-12-07 03:00:00",
+    "entry_swrsi": 76.2281945242663
   },
   "BICO/USDT|1h": {
     "dir": "long",
@@ -1260,10 +1260,10 @@
     "entry_swrsi": 75.50252943754614
   },
   "IOST/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.0007482,
-    "entry_time": "2026-10-17 17:00:00",
-    "entry_swrsi": 20.61514856453976
+    "dir": "short",
+    "entry_price": 0.0005114,
+    "entry_time": "2026-12-07 03:00:00",
+    "entry_swrsi": 74.80496947227638
   },
   "KAIA/USDT|1h": {
     "dir": "long",
@@ -1320,10 +1320,10 @@
     "entry_swrsi": 21.312013844797857
   },
   "MOODENG/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.02685,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 27.64067036768403
+    "dir": "short",
+    "entry_price": 0.02666,
+    "entry_time": "2026-12-07 03:00:00",
+    "entry_swrsi": 72.67632902790571
   },
   "MOVE/USDT|1h": {
     "dir": "long",
