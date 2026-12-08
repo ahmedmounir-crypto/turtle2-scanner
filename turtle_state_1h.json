@@ -2790,10 +2790,10 @@
     "entry_swrsi": 40.640721804982476
   },
   "XJPM/USDT|1h": {
-    "dir": "short",
-    "entry_price": 315.61,
-    "entry_time": "2026-12-07 15:00:00",
-    "entry_swrsi": 46.10123435989645
+    "dir": "long",
+    "entry_price": 314.35,
+    "entry_time": "2026-12-08 04:00:00",
+    "entry_swrsi": 20.664795834483385
   },
   "XGILD/USDT|1h": {
     "dir": "short",
