@@ -1020,10 +1020,10 @@
     "entry_swrsi": 22.832570686839738
   },
   "FLUID/USDT|1d": {
-    "dir": "short",
-    "entry_price": 1.9317,
-    "entry_time": "2026-10-06 00:00:00",
-    "entry_swrsi": 76.23101286240649
+    "dir": "long",
+    "entry_price": 1.0531,
+    "entry_time": "2026-12-07 00:00:00",
+    "entry_swrsi": 23.0047440421312
   },
   "XAMAT/USDT|1d": {
     "dir": "long",
@@ -1080,10 +1080,10 @@
     "entry_swrsi": 21.715787357037012
   },
   "DOS/USDT|1d": {
-    "dir": "short",
-    "entry_price": 0.2327,
-    "entry_time": "2026-10-12 00:00:00",
-    "entry_swrsi": 60.78615649663162
+    "dir": "long",
+    "entry_price": 0.05114,
+    "entry_time": "2026-12-07 00:00:00",
+    "entry_swrsi": 20.77581872820966
   },
   "XCBRS/USDT|1d": {
     "dir": "long",
@@ -1930,5 +1930,11 @@
     "entry_price": 451.88,
     "entry_time": "2026-12-06 00:00:00",
     "entry_swrsi": 21.24391658213106
+  },
+  "XWEN/USDT|1d": {
+    "dir": "short",
+    "entry_price": 9.662,
+    "entry_time": "2026-12-07 00:00:00",
+    "entry_swrsi": 79.40916793818545
   }
 }
