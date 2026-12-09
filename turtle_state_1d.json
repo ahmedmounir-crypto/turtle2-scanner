@@ -1936,5 +1936,11 @@
     "entry_price": 9.662,
     "entry_time": "2026-12-07 00:00:00",
     "entry_swrsi": 79.40916793818545
+  },
+  "DYDX/USDT|1d": {
+    "dir": "long",
+    "entry_price": 0.05332,
+    "entry_time": "2026-12-08 00:00:00",
+    "entry_swrsi": 22.120620242315656
   }
 }
