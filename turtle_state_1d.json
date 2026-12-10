@@ -438,10 +438,10 @@
     "entry_swrsi": 77.36431182895753
   },
   "ZRO/USDT|1d": {
-    "dir": "short",
-    "entry_price": 1.0899,
-    "entry_time": "2026-08-24 00:00:00",
-    "entry_swrsi": 75.34166157039817
+    "dir": "long",
+    "entry_price": 0.7,
+    "entry_time": "2026-12-09 00:00:00",
+    "entry_swrsi": 22.706453854831825
   },
   "ZRX/USDT|1d": {
     "dir": "short",
