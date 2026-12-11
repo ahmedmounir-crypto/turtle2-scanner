@@ -1050,10 +1050,10 @@
     "entry_swrsi": 66.43007605361103
   },
   "XCSCO/USDT|1d": {
-    "dir": "long",
-    "entry_price": 99.32,
-    "entry_time": "2026-11-09 00:00:00",
-    "entry_swrsi": 32.24507438734945
+    "dir": "short",
+    "entry_price": 115.64,
+    "entry_time": "2026-12-10 00:00:00",
+    "entry_swrsi": 73.47721872719224
   },
   "XLITE/USDT|1d": {
     "dir": "short",
@@ -1494,10 +1494,10 @@
     "entry_swrsi": 22.161018486267043
   },
   "XSNXX/USDT|1d": {
-    "dir": "long",
-    "entry_price": 3.757,
-    "entry_time": "2026-11-09 00:00:00",
-    "entry_swrsi": 23.42854331379636
+    "dir": "short",
+    "entry_price": 14.076,
+    "entry_time": "2026-12-10 00:00:00",
+    "entry_swrsi": 75.7386536550147
   },
   "PI/USDT|1d": {
     "dir": "long",
