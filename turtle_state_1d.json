@@ -180,10 +180,10 @@
     "entry_swrsi": 20.336365873811513
   },
   "COMP/USDT|1d": {
-    "dir": "short",
-    "entry_price": 19.72,
-    "entry_time": "2026-08-22 00:00:00",
-    "entry_swrsi": 79.97991588019849
+    "dir": "long",
+    "entry_price": 12.02,
+    "entry_time": "2026-12-11 00:00:00",
+    "entry_swrsi": 25.545901599334776
   },
   "ENS/USDT|1d": {
     "dir": "long",
@@ -1942,5 +1942,11 @@
     "entry_price": 0.05332,
     "entry_time": "2026-12-08 00:00:00",
     "entry_swrsi": 22.120620242315656
+  },
+  "WOO/USDT|1d": {
+    "dir": "short",
+    "entry_price": 0.0123,
+    "entry_time": "2026-12-11 00:00:00",
+    "entry_swrsi": 75.02658094409877
   }
 }
