@@ -606,10 +606,10 @@
     "entry_swrsi": 21.127496482272857
   },
   "SONIC/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.02179,
-    "entry_time": "2026-09-15 15:00:00",
-    "entry_swrsi": 25.792193875957505
+    "dir": "short",
+    "entry_price": 0.01706,
+    "entry_time": "2026-12-12 03:00:00",
+    "entry_swrsi": 79.3251723654606
   },
   "TOSHI/USDT|1h": {
     "dir": "long",
