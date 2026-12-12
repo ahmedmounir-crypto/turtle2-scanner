@@ -1998,10 +1998,10 @@
     "entry_swrsi": 69.7557745305285
   },
   "XRIVN/USDT|1h": {
-    "dir": "long",
-    "entry_price": 14.79,
-    "entry_time": "2026-09-29 09:00:00",
-    "entry_swrsi": 21.467223734341484
+    "dir": "short",
+    "entry_price": 12.06,
+    "entry_time": "2026-12-12 18:00:00",
+    "entry_swrsi": 78.73249122849481
   },
   "WIN/USDT|1h": {
     "dir": "long",
@@ -2382,10 +2382,10 @@
     "entry_swrsi": 31.704599921349836
   },
   "RLUSD/USDT|1h": {
-    "dir": "short",
-    "entry_price": 1.0006,
-    "entry_time": "2026-09-16 14:00:00",
-    "entry_swrsi": 59.50909753088837
+    "dir": "long",
+    "entry_price": 1.0005,
+    "entry_time": "2026-12-12 18:00:00",
+    "entry_swrsi": 38.42654623565596
   },
   "ZBCN/USDT|1h": {
     "dir": "short",
