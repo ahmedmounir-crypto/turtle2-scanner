@@ -30,10 +30,10 @@
     "entry_swrsi": 25.643374017605684
   },
   "ETHFI/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.6297,
-    "entry_time": "2026-10-14 16:00:00",
-    "entry_swrsi": 21.000237474303535
+    "dir": "short",
+    "entry_price": 0.3682,
+    "entry_time": "2026-12-13 07:00:00",
+    "entry_swrsi": 77.9200293729695
   },
   "LDO/USDT|1h": {
     "dir": "long",
@@ -1266,10 +1266,10 @@
     "entry_swrsi": 74.80496947227638
   },
   "KAIA/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.04028,
-    "entry_time": "2026-10-18 20:00:00",
-    "entry_swrsi": 20.32776106937842
+    "dir": "short",
+    "entry_price": 0.02581,
+    "entry_time": "2026-12-13 07:00:00",
+    "entry_swrsi": 72.73303986529693
   },
   "KITE/USDT|1h": {
     "dir": "short",
@@ -2658,10 +2658,10 @@
     "entry_swrsi": 42.1670506975908
   },
   "XOSCR/USDT|1h": {
-    "dir": "long",
-    "entry_price": 28.52,
-    "entry_time": "2026-11-18 18:00:00",
-    "entry_swrsi": 23.06946636457186
+    "dir": "short",
+    "entry_price": 24.16,
+    "entry_time": "2026-12-13 07:00:00",
+    "entry_swrsi": 75.41163488657018
   },
   "XRDW/USDT|1h": {
     "dir": "short",
