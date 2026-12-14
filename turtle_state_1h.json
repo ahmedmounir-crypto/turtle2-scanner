@@ -1032,10 +1032,10 @@
     "entry_swrsi": 21.439768919973737
   },
   "TRUMP/USDT|1h": {
-    "dir": "long",
-    "entry_price": 2.03,
-    "entry_time": "2026-09-09 23:00:00",
-    "entry_swrsi": 22.82276013672936
+    "dir": "short",
+    "entry_price": 0.825,
+    "entry_time": "2026-12-14 11:00:00",
+    "entry_swrsi": 77.1038628143694
   },
   "XCOIN/USDT|1h": {
     "dir": "long",
@@ -2556,10 +2556,10 @@
     "entry_swrsi": 77.95673644764362
   },
   "XAMC/USDT|1h": {
-    "dir": "short",
-    "entry_price": 3.222,
-    "entry_time": "2026-12-04 18:00:00",
-    "entry_swrsi": 79.4213087406124
+    "dir": "long",
+    "entry_price": 3.688,
+    "entry_time": "2026-12-14 11:00:00",
+    "entry_swrsi": 35.361727544637226
   },
   "XSIMO/USDT|1h": {
     "dir": "long",
@@ -2694,10 +2694,10 @@
     "entry_swrsi": 31.688053736923365
   },
   "XWMT/USDT|1h": {
-    "dir": "long",
-    "entry_price": 126.81,
-    "entry_time": "2026-12-02 22:00:00",
-    "entry_swrsi": 21.63441723113925
+    "dir": "short",
+    "entry_price": 124.06,
+    "entry_time": "2026-12-14 11:00:00",
+    "entry_swrsi": 55.45804258923077
   },
   "XGTLB/USDT|1h": {
     "dir": "long",
@@ -2772,10 +2772,10 @@
     "entry_swrsi": 21.95519229831629
   },
   "XIBKR/USDT|1h": {
-    "dir": "long",
-    "entry_price": 78.518,
-    "entry_time": "2026-11-17 11:00:00",
-    "entry_swrsi": 20.669643717789995
+    "dir": "short",
+    "entry_price": 78.017,
+    "entry_time": "2026-12-14 11:00:00",
+    "entry_swrsi": 78.32357614699093
   },
   "XVICR/USDT|1h": {
     "dir": "long",
