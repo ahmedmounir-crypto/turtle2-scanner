@@ -1320,10 +1320,10 @@
     "entry_swrsi": 21.312013844797857
   },
   "MOODENG/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.02666,
-    "entry_time": "2026-12-07 03:00:00",
-    "entry_swrsi": 72.67632902790571
+    "dir": "long",
+    "entry_price": 0.02288,
+    "entry_time": "2026-12-15 09:00:00",
+    "entry_swrsi": 30.115134868910015
   },
   "MOVE/USDT|1h": {
     "dir": "long",
