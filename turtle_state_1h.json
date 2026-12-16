@@ -294,10 +294,10 @@
     "entry_swrsi": 78.72716109800469
   },
   "XTER/USDT|1h": {
-    "dir": "short",
-    "entry_price": 302.5,
-    "entry_time": "2026-10-27 20:00:00",
-    "entry_swrsi": 47.152705668006035
+    "dir": "long",
+    "entry_price": 221.39,
+    "entry_time": "2026-12-16 03:00:00",
+    "entry_swrsi": 42.30143397507784
   },
   "XXLE/USDT|1h": {
     "dir": "short",
@@ -642,10 +642,10 @@
     "entry_swrsi": 27.201177588293792
   },
   "ZRX/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.10394,
-    "entry_time": "2026-10-18 18:00:00",
-    "entry_swrsi": 22.57450665776455
+    "dir": "short",
+    "entry_price": 0.06621,
+    "entry_time": "2026-12-16 03:00:00",
+    "entry_swrsi": 73.91924647798712
   },
   "A/USDT|1h": {
     "dir": "long",
@@ -1296,10 +1296,10 @@
     "entry_swrsi": 26.862141001262607
   },
   "LTC/USDT|1h": {
-    "dir": "long",
-    "entry_price": 67.76,
-    "entry_time": "2026-10-07 05:00:00",
-    "entry_swrsi": 25.4049154840034
+    "dir": "short",
+    "entry_price": 41.89,
+    "entry_time": "2026-12-16 03:00:00",
+    "entry_swrsi": 78.18212022781343
   },
   "LUNA/USDT|1h": {
     "dir": "long",
@@ -2784,10 +2784,10 @@
     "entry_swrsi": 60.11577649092625
   },
   "XBIDU/USDT|1h": {
-    "dir": "short",
-    "entry_price": 62.52,
-    "entry_time": "2026-11-27 01:00:00",
-    "entry_swrsi": 40.640721804982476
+    "dir": "long",
+    "entry_price": 62.55,
+    "entry_time": "2026-12-16 03:00:00",
+    "entry_swrsi": 32.122747895156415
   },
   "XJPM/USDT|1h": {
     "dir": "long",
@@ -2892,10 +2892,10 @@
     "entry_swrsi": 74.20913295582871
   },
   "XAMGN/USDT|1h": {
-    "dir": "short",
-    "entry_price": 474.48,
-    "entry_time": "2026-11-28 01:00:00",
-    "entry_swrsi": 77.03166859762685
+    "dir": "long",
+    "entry_price": 465.15,
+    "entry_time": "2026-12-16 03:00:00",
+    "entry_swrsi": 23.780081255633295
   },
   "XTLT/USDT|1h": {
     "dir": "long",
