@@ -906,10 +906,10 @@
     "entry_swrsi": 77.64924546761561
   },
   "XGME/USDT|1d": {
-    "dir": "short",
-    "entry_price": 23.39,
-    "entry_time": "2026-09-25 00:00:00",
-    "entry_swrsi": 68.05699325488226
+    "dir": "long",
+    "entry_price": 20.71,
+    "entry_time": "2026-12-15 00:00:00",
+    "entry_swrsi": 22.802929756815704
   },
   "PROS/USDT|1d": {
     "dir": "short",
