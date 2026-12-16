@@ -2950,5 +2950,11 @@
     "entry_price": 233.93,
     "entry_time": "2026-12-11 10:00:00",
     "entry_swrsi": 37.05228886393545
+  },
+  "XSKDD/USDT|1h": {
+    "dir": "long",
+    "entry_price": 7.085,
+    "entry_time": "2026-12-16 21:00:00",
+    "entry_swrsi": 21.22016708279759
   }
 }
