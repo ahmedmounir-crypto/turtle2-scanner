@@ -216,10 +216,10 @@
     "entry_swrsi": 79.70179265088125
   },
   "SPURS/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.0456,
-    "entry_time": "2026-10-24 18:00:00",
-    "entry_swrsi": 54.653972038086195
+    "dir": "short",
+    "entry_price": 0.03061,
+    "entry_time": "2026-12-17 19:00:00",
+    "entry_swrsi": 71.2575710430838
   },
   "XAMD/USDT|1h": {
     "dir": "long",
@@ -750,10 +750,10 @@
     "entry_swrsi": 78.59897674795796
   },
   "USDS/USDT|1h": {
-    "dir": "short",
-    "entry_price": 1.0008,
-    "entry_time": "2026-11-17 11:00:00",
-    "entry_swrsi": 68.85430152930054
+    "dir": "long",
+    "entry_price": 1.0009,
+    "entry_time": "2026-12-17 19:00:00",
+    "entry_swrsi": 29.200055174046806
   },
   "VELO/USDT|1h": {
     "dir": "long",
@@ -1038,10 +1038,10 @@
     "entry_swrsi": 77.1038628143694
   },
   "XCOIN/USDT|1h": {
-    "dir": "long",
-    "entry_price": 162.5,
-    "entry_time": "2026-10-26 04:00:00",
-    "entry_swrsi": 30.963012734277573
+    "dir": "short",
+    "entry_price": 92.65,
+    "entry_time": "2026-12-17 19:00:00",
+    "entry_swrsi": 75.08458520734825
   },
   "ZAMA/USDT|1h": {
     "dir": "long",
@@ -1212,10 +1212,10 @@
     "entry_swrsi": 21.863609135743083
   },
   "DOGE/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.09055,
-    "entry_time": "2026-10-07 05:00:00",
-    "entry_swrsi": 22.646581695348484
+    "dir": "short",
+    "entry_price": 0.04733,
+    "entry_time": "2026-12-17 19:00:00",
+    "entry_swrsi": 75.49520465627404
   },
   "EIGEN/USDT|1h": {
     "dir": "long",
@@ -1344,10 +1344,10 @@
     "entry_swrsi": 24.44608796702358
   },
   "PENGU/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.00715,
-    "entry_time": "2026-10-18 20:00:00",
-    "entry_swrsi": 26.175941482740438
+    "dir": "short",
+    "entry_price": 0.003364,
+    "entry_time": "2026-12-17 19:00:00",
+    "entry_swrsi": 78.28238396690088
   },
   "PHA/USDT|1h": {
     "dir": "short",
@@ -1494,10 +1494,10 @@
     "entry_swrsi": 79.04888044944721
   },
   "BIO/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.029,
-    "entry_time": "2026-10-07 05:00:00",
-    "entry_swrsi": 22.428312822875476
+    "dir": "short",
+    "entry_price": 0.01262,
+    "entry_time": "2026-12-17 19:00:00",
+    "entry_swrsi": 78.53635622947287
   },
   "BONK/USDT|1h": {
     "dir": "short",
