@@ -882,10 +882,10 @@
     "entry_swrsi": 22.660010563789374
   },
   "ZAMA/USDT|1d": {
-    "dir": "short",
-    "entry_price": 0.09212,
-    "entry_time": "2026-09-23 00:00:00",
-    "entry_swrsi": 78.94131619719955
+    "dir": "long",
+    "entry_price": 0.03246,
+    "entry_time": "2026-12-17 00:00:00",
+    "entry_swrsi": 20.676675733264265
   },
   "ZETA/USDT|1d": {
     "dir": "short",
@@ -1140,10 +1140,10 @@
     "entry_swrsi": 20.346631653967954
   },
   "BASED/USDT|1d": {
-    "dir": "long",
-    "entry_price": 0.05606,
-    "entry_time": "2026-10-16 00:00:00",
-    "entry_swrsi": 35.90383528729116
+    "dir": "short",
+    "entry_price": 0.05555,
+    "entry_time": "2026-12-17 00:00:00",
+    "entry_swrsi": 75.88002869115246
   },
   "XBSP/USDT|1d": {
     "dir": "short",
@@ -1954,5 +1954,11 @@
     "entry_price": 3.478,
     "entry_time": "2026-12-16 00:00:00",
     "entry_swrsi": 62.53460957146152
+  },
+  "XAAPL/USDT|1d": {
+    "dir": "long",
+    "entry_price": 330.31,
+    "entry_time": "2026-12-17 00:00:00",
+    "entry_swrsi": 24.35584989780869
   }
 }
