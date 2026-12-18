@@ -2658,10 +2658,10 @@
     "entry_swrsi": 78.8122359846935
   },
   "XOSCR/USDT|1h": {
-    "dir": "long",
-    "entry_price": 22.82,
-    "entry_time": "2026-12-16 14:00:00",
-    "entry_swrsi": 28.90106094107771
+    "dir": "short",
+    "entry_price": 25.39,
+    "entry_time": "2026-12-18 08:00:00",
+    "entry_swrsi": 74.82097056592167
   },
   "XRDW/USDT|1h": {
     "dir": "short",
