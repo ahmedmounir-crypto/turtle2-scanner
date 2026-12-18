@@ -732,10 +732,10 @@
     "entry_swrsi": 75.72688630575428
   },
   "XTWLO/USDT|1h": {
-    "dir": "short",
-    "entry_price": 175.06,
-    "entry_time": "2026-12-16 14:00:00",
-    "entry_swrsi": 79.13250377487653
+    "dir": "long",
+    "entry_price": 178.4,
+    "entry_time": "2026-12-18 14:00:00",
+    "entry_swrsi": 43.48067115305529
   },
   "XAVGO/USDT|1h": {
     "dir": "short",
@@ -1830,10 +1830,10 @@
     "entry_swrsi": 22.227050809479127
   },
   "PARTI/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.03754,
-    "entry_time": "2026-11-21 11:00:00",
-    "entry_swrsi": 73.26880746079902
+    "dir": "long",
+    "entry_price": 0.02962,
+    "entry_time": "2026-12-18 14:00:00",
+    "entry_swrsi": 27.026966768565615
   },
   "PIXEL/USDT|1h": {
     "dir": "long",
