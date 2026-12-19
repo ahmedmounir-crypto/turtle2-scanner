@@ -366,10 +366,10 @@
     "entry_swrsi": 25.616636445031215
   },
   "ASP/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.010783,
-    "entry_time": "2026-11-02 00:00:00",
-    "entry_swrsi": 23.34559788935598
+    "dir": "short",
+    "entry_price": 0.008002,
+    "entry_time": "2026-12-19 13:00:00",
+    "entry_swrsi": 71.71784894837309
   },
   "CSPR/USDT|1h": {
     "dir": "short",
@@ -846,10 +846,10 @@
     "entry_swrsi": 28.252181945230724
   },
   "SKY/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.06945,
-    "entry_time": "2026-10-24 13:00:00",
-    "entry_swrsi": 21.39789108479889
+    "dir": "short",
+    "entry_price": 0.04848,
+    "entry_time": "2026-12-19 13:00:00",
+    "entry_swrsi": 76.91155502290346
   },
   "VELODROME/USDT|1h": {
     "dir": "long",
@@ -1542,10 +1542,10 @@
     "entry_swrsi": 76.12847138961584
   },
   "SSV/USDT|1h": {
-    "dir": "long",
-    "entry_price": 2.484,
-    "entry_time": "2026-10-18 18:00:00",
-    "entry_swrsi": 22.84632536248614
+    "dir": "short",
+    "entry_price": 1.812,
+    "entry_time": "2026-12-19 13:00:00",
+    "entry_swrsi": 78.80519380381881
   },
   "SWFTC/USDT|1h": {
     "dir": "long",
@@ -2442,10 +2442,10 @@
     "entry_swrsi": 77.95708676393356
   },
   "XPENG/USDT|1h": {
-    "dir": "long",
-    "entry_price": 54.93,
-    "entry_time": "2026-10-29 23:00:00",
-    "entry_swrsi": 22.769800759113224
+    "dir": "short",
+    "entry_price": 43.66,
+    "entry_time": "2026-12-19 13:00:00",
+    "entry_swrsi": 76.38258796332345
   },
   "XSONY/USDT|1h": {
     "dir": "short",
