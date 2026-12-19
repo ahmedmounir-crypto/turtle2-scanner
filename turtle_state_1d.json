@@ -228,10 +228,10 @@
     "entry_swrsi": 26.98950705385548
   },
   "KMNO/USDT|1d": {
-    "dir": "short",
-    "entry_price": 0.0245,
-    "entry_time": "2026-08-22 00:00:00",
-    "entry_swrsi": 78.06434228454233
+    "dir": "long",
+    "entry_price": 0.01709,
+    "entry_time": "2026-12-18 00:00:00",
+    "entry_swrsi": 20.533452368256626
   },
   "MASK/USDT|1d": {
     "dir": "long",
