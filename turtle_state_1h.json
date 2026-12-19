@@ -234,10 +234,10 @@
     "entry_swrsi": 78.8681610160493
   },
   "XHIMS/USDT|1h": {
-    "dir": "long",
-    "entry_price": 28.55,
-    "entry_time": "2026-09-23 23:00:00",
-    "entry_swrsi": 20.510021567950524
+    "dir": "short",
+    "entry_price": 13.56,
+    "entry_time": "2026-12-19 01:00:00",
+    "entry_swrsi": 79.49813888301911
   },
   "BTC/USDT|1h": {
     "dir": "long",
@@ -408,10 +408,10 @@
     "entry_swrsi": 20.50013277719488
   },
   "VIRTUAL/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.6602,
-    "entry_time": "2026-09-09 23:00:00",
-    "entry_swrsi": 25.30973069826296
+    "dir": "short",
+    "entry_price": 0.3077,
+    "entry_time": "2026-12-19 01:00:00",
+    "entry_swrsi": 79.30984470062003
   },
   "XMSTR/USDT|1h": {
     "dir": "short",
@@ -978,10 +978,10 @@
     "entry_swrsi": 69.31954042919455
   },
   "XIWM/USDT|1h": {
-    "dir": "long",
-    "entry_price": 277.19,
-    "entry_time": "2026-11-13 21:00:00",
-    "entry_swrsi": 39.129898512484225
+    "dir": "short",
+    "entry_price": 268.13,
+    "entry_time": "2026-12-19 01:00:00",
+    "entry_swrsi": 75.98460309495182
   },
   "ZORA/USDT|1h": {
     "dir": "long",
