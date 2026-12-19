@@ -174,10 +174,10 @@
     "entry_swrsi": 20.709084305311766
   },
   "XIREN/USDT|1h": {
-    "dir": "long",
-    "entry_price": 24.81,
-    "entry_time": "2026-10-29 23:00:00",
-    "entry_swrsi": 20.06510242294081
+    "dir": "short",
+    "entry_price": 14.48,
+    "entry_time": "2026-12-19 07:00:00",
+    "entry_swrsi": 73.27633366479927
   },
   "DUCK/USDT|1h": {
     "dir": "long",
@@ -1008,10 +1008,10 @@
     "entry_swrsi": 78.37038333251908
   },
   "KNC/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.14083,
-    "entry_time": "2026-09-23 21:00:00",
-    "entry_swrsi": 21.174123260898874
+    "dir": "short",
+    "entry_price": 0.08284,
+    "entry_time": "2026-12-19 07:00:00",
+    "entry_swrsi": 77.2270587208911
   },
   "MEGA/USDT|1h": {
     "dir": "short",
@@ -2514,10 +2514,10 @@
     "entry_swrsi": 74.9845076299175
   },
   "XSHLD/USDT|1h": {
-    "dir": "long",
-    "entry_price": 63.27,
-    "entry_time": "2026-12-09 14:00:00",
-    "entry_swrsi": 44.669405303326144
+    "dir": "short",
+    "entry_price": 62.39,
+    "entry_time": "2026-12-19 07:00:00",
+    "entry_swrsi": 72.29362125502304
   },
   "XTMF/USDT|1h": {
     "dir": "short",
