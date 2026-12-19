@@ -1476,10 +1476,10 @@
     "entry_swrsi": 78.68834196634423
   },
   "GALFT/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.8101,
-    "entry_time": "2026-11-02 00:00:00",
-    "entry_swrsi": 78.63169421149723
+    "dir": "long",
+    "entry_price": 0.974,
+    "entry_time": "2026-12-19 20:00:00",
+    "entry_swrsi": 20.66717958177303
   },
   "MET/USDT|1h": {
     "dir": "long",
