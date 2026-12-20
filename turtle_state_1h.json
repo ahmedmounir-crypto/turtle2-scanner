@@ -1398,10 +1398,10 @@
     "entry_swrsi": 25.16241299664271
   },
   "STRK/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.04696,
-    "entry_time": "2026-10-24 16:00:00",
-    "entry_swrsi": 20.900840342778757
+    "dir": "short",
+    "entry_price": 0.04991,
+    "entry_time": "2026-12-20 10:00:00",
+    "entry_swrsi": 76.11579458177539
   },
   "SUI/USDT|1h": {
     "dir": "long",
@@ -2376,10 +2376,10 @@
     "entry_swrsi": 21.75477454018729
   },
   "ORBS/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.005913,
-    "entry_time": "2026-12-04 10:00:00",
-    "entry_swrsi": 31.704599921349836
+    "dir": "short",
+    "entry_price": 0.005611,
+    "entry_time": "2026-12-20 10:00:00",
+    "entry_swrsi": 67.45358835863532
   },
   "RLUSD/USDT|1h": {
     "dir": "long",
@@ -2974,5 +2974,11 @@
     "entry_price": 4.732,
     "entry_time": "2026-12-18 22:00:00",
     "entry_swrsi": 79.92144659422095
+  },
+  "XNET/USDT|1h": {
+    "dir": "short",
+    "entry_price": 384.51,
+    "entry_time": "2026-12-20 10:00:00",
+    "entry_swrsi": 71.97796787655842
   }
 }
