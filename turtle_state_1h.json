@@ -1302,10 +1302,10 @@
     "entry_swrsi": 78.18212022781343
   },
   "LUNA/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.04371,
-    "entry_time": "2026-10-14 16:00:00",
-    "entry_swrsi": 27.71108424630105
+    "dir": "short",
+    "entry_price": 0.03092,
+    "entry_time": "2026-12-20 19:00:00",
+    "entry_swrsi": 73.92810623471875
   },
   "MAGIC/USDT|1h": {
     "dir": "long",
