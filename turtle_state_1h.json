@@ -2760,10 +2760,10 @@
     "entry_swrsi": 69.47184396894295
   },
   "XGE/USDT|1h": {
-    "dir": "long",
-    "entry_price": 324.99,
-    "entry_time": "2026-11-15 18:00:00",
-    "entry_swrsi": 28.4972097580053
+    "dir": "short",
+    "entry_price": 338.31,
+    "entry_time": "2026-12-20 22:00:00",
+    "entry_swrsi": 45.54861036704059
   },
   "XSOFI/USDT|1h": {
     "dir": "long",
