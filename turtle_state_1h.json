@@ -300,10 +300,10 @@
     "entry_swrsi": 42.30143397507784
   },
   "XXLE/USDT|1h": {
-    "dir": "long",
-    "entry_price": 59.64,
-    "entry_time": "2026-12-21 08:00:00",
-    "entry_swrsi": 29.69711890684497
+    "dir": "short",
+    "entry_price": 61.49,
+    "entry_time": "2026-12-22 20:00:00",
+    "entry_swrsi": 71.07989577728416
   },
   "ME/USDT|1h": {
     "dir": "short",
@@ -1926,10 +1926,10 @@
     "entry_swrsi": 27.51208029595343
   },
   "XAPLD/USDT|1h": {
-    "dir": "short",
-    "entry_price": 12.44,
-    "entry_time": "2026-12-19 17:00:00",
-    "entry_swrsi": 72.20977880169193
+    "dir": "long",
+    "entry_price": 10.65,
+    "entry_time": "2026-12-22 20:00:00",
+    "entry_swrsi": 31.074297867600418
   },
   "XAUT/USDT|1h": {
     "dir": "short",
@@ -2508,10 +2508,10 @@
     "entry_swrsi": 33.75049396830026
   },
   "XTSEM/USDT|1h": {
-    "dir": "short",
-    "entry_price": 169.87,
-    "entry_time": "2026-10-26 10:00:00",
-    "entry_swrsi": 74.9845076299175
+    "dir": "long",
+    "entry_price": 134.4,
+    "entry_time": "2026-12-22 20:00:00",
+    "entry_swrsi": 21.727432225927277
   },
   "XSHLD/USDT|1h": {
     "dir": "short",
@@ -2682,10 +2682,10 @@
     "entry_swrsi": 72.53180435640202
   },
   "XXOM/USDT|1h": {
-    "dir": "long",
-    "entry_price": 153.77,
-    "entry_time": "2026-12-21 08:00:00",
-    "entry_swrsi": 38.067870926636296
+    "dir": "short",
+    "entry_price": 158.69,
+    "entry_time": "2026-12-22 20:00:00",
+    "entry_swrsi": 71.00534240458845
   },
   "XPYPL/USDT|1h": {
     "dir": "long",
@@ -2748,10 +2748,10 @@
     "entry_swrsi": 67.99903216485693
   },
   "XBAC/USDT|1h": {
-    "dir": "short",
-    "entry_price": 50.95,
-    "entry_time": "2026-11-14 14:00:00",
-    "entry_swrsi": 61.29276018193902
+    "dir": "long",
+    "entry_price": 46.54,
+    "entry_time": "2026-12-22 20:00:00",
+    "entry_swrsi": 24.98313961358599
   },
   "XCVNA/USDT|1h": {
     "dir": "short",
@@ -2986,5 +2986,11 @@
     "entry_price": 10.037,
     "entry_time": "2026-12-22 14:00:00",
     "entry_swrsi": 20.155562063370773
+  },
+  "STRN/USDT|1h": {
+    "dir": "long",
+    "entry_price": 0.04615,
+    "entry_time": "2026-12-22 20:00:00",
+    "entry_swrsi": 33.188045521901266
   }
 }
