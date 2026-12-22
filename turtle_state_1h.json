@@ -498,10 +498,10 @@
     "entry_swrsi": 79.46075756471168
   },
   "CC/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.11109,
-    "entry_time": "2026-09-02 16:00:00",
-    "entry_swrsi": 29.23782777544671
+    "dir": "short",
+    "entry_price": 0.07912,
+    "entry_time": "2026-12-22 00:00:00",
+    "entry_swrsi": 72.05403781947328
   },
   "FOGO/USDT|1h": {
     "dir": "short",
@@ -2502,10 +2502,10 @@
     "entry_swrsi": 27.723314299669376
   },
   "XFWDI/USDT|1h": {
-    "dir": "short",
-    "entry_price": 2.766,
-    "entry_time": "2026-12-13 22:00:00",
-    "entry_swrsi": 79.7956896874152
+    "dir": "long",
+    "entry_price": 2.627,
+    "entry_time": "2026-12-22 00:00:00",
+    "entry_swrsi": 33.75049396830026
   },
   "XTSEM/USDT|1h": {
     "dir": "short",
