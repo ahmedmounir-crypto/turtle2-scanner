@@ -516,10 +516,10 @@
     "entry_swrsi": 21.17218355124683
   },
   "ALGO/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.10689,
-    "entry_time": "2026-10-18 20:00:00",
-    "entry_swrsi": 22.70538042881884
+    "dir": "short",
+    "entry_price": 0.1094,
+    "entry_time": "2026-12-23 00:00:00",
+    "entry_swrsi": 79.40225996789056
   },
   "ANIME/USDT|1h": {
     "dir": "long",
@@ -1464,10 +1464,10 @@
     "entry_swrsi": 73.997267331517
   },
   "ZEC/USDT|1h": {
-    "dir": "long",
-    "entry_price": 1137.64,
-    "entry_time": "2026-10-08 17:00:00",
-    "entry_swrsi": 22.613605949257508
+    "dir": "short",
+    "entry_price": 759.5,
+    "entry_time": "2026-12-23 00:00:00",
+    "entry_swrsi": 75.51389981015795
   },
   "ZEN/USDT|1h": {
     "dir": "short",
@@ -1770,10 +1770,10 @@
     "entry_swrsi": 79.60980358981374
   },
   "OKB/USDT|1h": {
-    "dir": "long",
-    "entry_price": 85.18,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 22.219619665600412
+    "dir": "short",
+    "entry_price": 81.64,
+    "entry_time": "2026-12-23 00:00:00",
+    "entry_swrsi": 76.66139352959296
   },
   "OKSOL/USDT|1h": {
     "dir": "long",
@@ -2070,10 +2070,10 @@
     "entry_swrsi": 38.11324756723572
   },
   "CTC/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.09281,
-    "entry_time": "2026-10-17 19:00:00",
-    "entry_swrsi": 30.28763336466402
+    "dir": "short",
+    "entry_price": 0.05539,
+    "entry_time": "2026-12-23 00:00:00",
+    "entry_swrsi": 67.2457311466549
   },
   "OMI/USDT|1h": {
     "dir": "long",
@@ -2838,10 +2838,10 @@
     "entry_swrsi": 69.60748584364539
   },
   "XMPWR/USDT|1h": {
-    "dir": "short",
-    "entry_price": 1166.2,
-    "entry_time": "2026-11-23 00:00:00",
-    "entry_swrsi": 68.19135637638774
+    "dir": "long",
+    "entry_price": 1434.2,
+    "entry_time": "2026-12-23 00:00:00",
+    "entry_swrsi": 34.923917044893976
   },
   "XMINIMAX/USDT|1h": {
     "dir": "short",
@@ -2934,10 +2934,10 @@
     "entry_swrsi": 50.650307151509786
   },
   "XTWST/USDT|1h": {
-    "dir": "short",
-    "entry_price": 120.56,
-    "entry_time": "2026-12-17 15:00:00",
-    "entry_swrsi": 65.22194850734289
+    "dir": "long",
+    "entry_price": 128.07,
+    "entry_time": "2026-12-23 00:00:00",
+    "entry_swrsi": 28.389898989994784
   },
   "XADI/USDT|1h": {
     "dir": "short",
