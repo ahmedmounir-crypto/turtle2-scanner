@@ -228,10 +228,10 @@
     "entry_swrsi": 79.43535928550361
   },
   "XGME/USDT|1h": {
-    "dir": "long",
-    "entry_price": 21.47,
-    "entry_time": "2026-12-21 01:00:00",
-    "entry_swrsi": 31.546918057381756
+    "dir": "short",
+    "entry_price": 21.18,
+    "entry_time": "2026-12-23 19:00:00",
+    "entry_swrsi": 78.11167404460028
   },
   "XHIMS/USDT|1h": {
     "dir": "short",
@@ -876,10 +876,10 @@
     "entry_swrsi": 75.02352041111587
   },
   "KMNO/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.03827,
-    "entry_time": "2026-10-22 23:00:00",
-    "entry_swrsi": 22.186378206249607
+    "dir": "short",
+    "entry_price": 0.01725,
+    "entry_time": "2026-12-23 19:00:00",
+    "entry_swrsi": 72.01072834849194
   },
   "ZRO/USDT|1h": {
     "dir": "long",
@@ -1050,10 +1050,10 @@
     "entry_swrsi": 21.489437494923774
   },
   "ZETA/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.04834,
-    "entry_time": "2026-10-07 05:00:00",
-    "entry_swrsi": 24.95658410825976
+    "dir": "short",
+    "entry_price": 0.02243,
+    "entry_time": "2026-12-23 19:00:00",
+    "entry_swrsi": 73.85563391888176
   },
   "MINA/USDT|1h": {
     "dir": "short",
