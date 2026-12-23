@@ -1960,5 +1960,17 @@
     "entry_price": 330.31,
     "entry_time": "2026-12-17 00:00:00",
     "entry_swrsi": 24.35584989780869
+  },
+  "XBB/USDT|1d": {
+    "dir": "short",
+    "entry_price": 13.093,
+    "entry_time": "2026-12-22 00:00:00",
+    "entry_swrsi": 77.54412595300926
+  },
+  "XQNT/USDT|1d": {
+    "dir": "short",
+    "entry_price": 63.58,
+    "entry_time": "2026-12-22 00:00:00",
+    "entry_swrsi": 72.41392853255502
   }
 }
