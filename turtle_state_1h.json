@@ -2148,10 +2148,10 @@
     "entry_swrsi": 21.41334170356466
   },
   "AEON/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.05157,
-    "entry_time": "2026-10-12 16:00:00",
-    "entry_swrsi": 28.739991086325972
+    "dir": "short",
+    "entry_price": 0.01301,
+    "entry_time": "2026-12-23 06:00:00",
+    "entry_swrsi": 56.178230624834555
   },
   "BASED/USDT|1h": {
     "dir": "long",
