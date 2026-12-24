@@ -204,10 +204,10 @@
     "entry_swrsi": 22.205930919716696
   },
   "SLX/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.06406,
-    "entry_time": "2026-09-14 01:00:00",
-    "entry_swrsi": 21.551609402006193
+    "dir": "short",
+    "entry_price": 0.02203,
+    "entry_time": "2026-12-24 19:00:00",
+    "entry_swrsi": 66.92132089887109
   },
   "XPLTR/USDT|1h": {
     "dir": "short",
@@ -684,10 +684,10 @@
     "entry_swrsi": 23.933157404034063
   },
   "GALA/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.002337,
-    "entry_time": "2026-10-07 05:00:00",
-    "entry_swrsi": 28.77389288819077
+    "dir": "short",
+    "entry_price": 0.000948,
+    "entry_time": "2026-12-24 19:00:00",
+    "entry_swrsi": 74.75252971147079
   },
   "SPK/USDT|1h": {
     "dir": "short",
