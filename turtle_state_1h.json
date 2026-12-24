@@ -1782,10 +1782,10 @@
     "entry_swrsi": 31.03799343918252
   },
   "PI/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.06299,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 30.480806160115073
+    "dir": "short",
+    "entry_price": 0.05408,
+    "entry_time": "2026-12-24 06:00:00",
+    "entry_swrsi": 70.13903235745386
   },
   "RENDER/USDT|1h": {
     "dir": "long",
