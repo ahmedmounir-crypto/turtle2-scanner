@@ -2976,10 +2976,10 @@
     "entry_swrsi": 79.92144659422095
   },
   "XNET/USDT|1h": {
-    "dir": "short",
-    "entry_price": 384.51,
-    "entry_time": "2026-12-20 10:00:00",
-    "entry_swrsi": 71.97796787655842
+    "dir": "long",
+    "entry_price": 395.96,
+    "entry_time": "2026-12-23 23:00:00",
+    "entry_swrsi": 61.649144994261
   },
   "XSKUU/USDT|1h": {
     "dir": "long",
@@ -2992,5 +2992,11 @@
     "entry_price": 0.04615,
     "entry_time": "2026-12-22 20:00:00",
     "entry_swrsi": 33.188045521901266
+  },
+  "XDJT/USDT|1h": {
+    "dir": "long",
+    "entry_price": 2.1515,
+    "entry_time": "2026-12-23 23:00:00",
+    "entry_swrsi": 21.967775981283175
   }
 }
