@@ -702,10 +702,10 @@
     "entry_swrsi": 25.133093358608793
   },
   "BREV/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.05884,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 24.235472707945142
+    "dir": "short",
+    "entry_price": 0.06192,
+    "entry_time": "2026-12-24 23:00:00",
+    "entry_swrsi": 75.1651156995049
   },
   "CITY/USDT|1h": {
     "dir": "long",
@@ -2998,5 +2998,11 @@
     "entry_price": 2.1515,
     "entry_time": "2026-12-23 23:00:00",
     "entry_swrsi": 21.967775981283175
+  },
+  "XOXY/USDT|1h": {
+    "dir": "short",
+    "entry_price": 52.516,
+    "entry_time": "2026-12-24 23:00:00",
+    "entry_swrsi": 68.7436926466915
   }
 }
