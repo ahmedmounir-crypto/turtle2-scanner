@@ -144,10 +144,10 @@
     "entry_swrsi": 79.93260199741947
   },
   "JITOSOL/USDT|1h": {
-    "dir": "long",
-    "entry_price": 91.8,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 21.75897801199792
+    "dir": "short",
+    "entry_price": 80.81,
+    "entry_time": "2026-12-25 13:00:00",
+    "entry_swrsi": 60.39952548132832
   },
   "MEW/USDT|1h": {
     "dir": "long",
