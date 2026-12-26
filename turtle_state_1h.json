@@ -2988,10 +2988,10 @@
     "entry_swrsi": 20.155562063370773
   },
   "STRN/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.04615,
-    "entry_time": "2026-12-22 20:00:00",
-    "entry_swrsi": 33.188045521901266
+    "dir": "short",
+    "entry_price": 0.05323,
+    "entry_time": "2026-12-26 16:00:00",
+    "entry_swrsi": 66.6649270130646
   },
   "XDJT/USDT|1h": {
     "dir": "long",
