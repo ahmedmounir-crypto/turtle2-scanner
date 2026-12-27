@@ -1170,10 +1170,10 @@
     "entry_swrsi": 69.16479727505086
   },
   "BIGTIME/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.004419,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 23.887615727422475
+    "dir": "short",
+    "entry_price": 0.005609,
+    "entry_time": "2026-12-27 04:00:00",
+    "entry_swrsi": 74.0814503890186
   },
   "BLUR/USDT|1h": {
     "dir": "short",
