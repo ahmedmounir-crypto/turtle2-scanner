@@ -2628,10 +2628,10 @@
     "entry_swrsi": 40.972278741012815
   },
   "XPOET/USDT|1h": {
-    "dir": "long",
-    "entry_price": 4.357,
-    "entry_time": "2026-12-21 08:00:00",
-    "entry_swrsi": 55.687520235660365
+    "dir": "short",
+    "entry_price": 3.858,
+    "entry_time": "2026-12-27 21:00:00",
+    "entry_swrsi": 52.22967127971309
   },
   "XMRNA/USDT|1h": {
     "dir": "long",
