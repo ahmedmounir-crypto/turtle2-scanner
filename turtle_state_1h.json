@@ -336,10 +336,10 @@
     "entry_swrsi": 21.655879383997753
   },
   "XIBM/USDT|1h": {
-    "dir": "short",
-    "entry_price": 228.57,
-    "entry_time": "2026-10-01 13:00:00",
-    "entry_swrsi": 72.28325999151757
+    "dir": "long",
+    "entry_price": 283.76,
+    "entry_time": "2026-12-27 17:00:00",
+    "entry_swrsi": 27.39668034811775
   },
   "XMRVL/USDT|1h": {
     "dir": "short",
@@ -1080,10 +1080,10 @@
     "entry_swrsi": 76.34662065887616
   },
   "USD1/USDT|1h": {
-    "dir": "short",
-    "entry_price": 1.0,
-    "entry_time": "2026-09-11 13:00:00",
-    "entry_swrsi": 70.17368007722042
+    "dir": "long",
+    "entry_price": 0.9998,
+    "entry_time": "2026-12-27 17:00:00",
+    "entry_swrsi": 42.4127536938035
   },
   "LIT/USDT|1h": {
     "dir": "short",
