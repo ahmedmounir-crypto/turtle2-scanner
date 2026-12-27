@@ -1344,10 +1344,10 @@
     "entry_swrsi": 20.70697468268772
   },
   "CATI/USDT|1d": {
-    "dir": "long",
-    "entry_price": 0.04233,
-    "entry_time": "2026-10-31 00:00:00",
-    "entry_swrsi": 25.22182094540097
+    "dir": "short",
+    "entry_price": 0.04423,
+    "entry_time": "2026-12-26 00:00:00",
+    "entry_swrsi": 68.21937576046682
   },
   "AEON/USDT|1d": {
     "dir": "long",
@@ -1972,5 +1972,11 @@
     "entry_price": 63.58,
     "entry_time": "2026-12-22 00:00:00",
     "entry_swrsi": 72.41392853255502
+  },
+  "XSHOP/USDT|1d": {
+    "dir": "short",
+    "entry_price": 178.74,
+    "entry_time": "2026-12-26 00:00:00",
+    "entry_swrsi": 79.40937439089132
   }
 }
