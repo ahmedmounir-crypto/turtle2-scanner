@@ -1998,10 +1998,10 @@
     "entry_swrsi": 69.7557745305285
   },
   "XRIVN/USDT|1h": {
-    "dir": "short",
-    "entry_price": 12.06,
-    "entry_time": "2026-12-12 18:00:00",
-    "entry_swrsi": 78.73249122849481
+    "dir": "long",
+    "entry_price": 12.56,
+    "entry_time": "2026-12-28 19:00:00",
+    "entry_swrsi": 26.15928604399242
   },
   "WIN/USDT|1h": {
     "dir": "long",
