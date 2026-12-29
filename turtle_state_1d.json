@@ -1410,10 +1410,10 @@
     "entry_swrsi": 30.111334992438767
   },
   "XRDDT/USDT|1d": {
-    "dir": "long",
-    "entry_price": 102.1,
-    "entry_time": "2026-11-04 00:00:00",
-    "entry_swrsi": 25.563769054756044
+    "dir": "short",
+    "entry_price": 112.01,
+    "entry_time": "2026-12-28 00:00:00",
+    "entry_swrsi": 71.81689925547036
   },
   "FLOW/USDT|1d": {
     "dir": "long",
