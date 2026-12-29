@@ -2232,10 +2232,10 @@
     "entry_swrsi": 46.47165704204601
   },
   "ZENT/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.001489,
-    "entry_time": "2026-11-20 15:00:00",
-    "entry_swrsi": 25.795173527714603
+    "dir": "short",
+    "entry_price": 0.000965,
+    "entry_time": "2026-12-29 17:00:00",
+    "entry_swrsi": 66.88276285950727
   },
   "XAAPL/USDT|1h": {
     "dir": "short",
@@ -2568,10 +2568,10 @@
     "entry_swrsi": 45.050133672480136
   },
   "XOUST/USDT|1h": {
-    "dir": "long",
-    "entry_price": 30.01,
-    "entry_time": "2026-12-07 15:00:00",
-    "entry_swrsi": 34.79169785409692
+    "dir": "short",
+    "entry_price": 28.36,
+    "entry_time": "2026-12-29 17:00:00",
+    "entry_swrsi": 54.03497335727491
   },
   "XSPCH/USDT|1h": {
     "dir": "long",
