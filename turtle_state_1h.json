@@ -426,10 +426,10 @@
     "entry_swrsi": 75.49538192289084
   },
   "XAMAT/USDT|1h": {
-    "dir": "long",
-    "entry_price": 291.9,
-    "entry_time": "2026-12-28 08:00:00",
-    "entry_swrsi": 32.331463963738436
+    "dir": "short",
+    "entry_price": 305.04,
+    "entry_time": "2026-12-29 02:00:00",
+    "entry_swrsi": 77.17486670080537
   },
   "XAMZN/USDT|1h": {
     "dir": "short",
@@ -768,10 +768,10 @@
     "entry_swrsi": 20.57171175934645
   },
   "XASML/USDT|1h": {
-    "dir": "long",
-    "entry_price": 1705.74,
-    "entry_time": "2026-09-10 14:00:00",
-    "entry_swrsi": 33.208040158415685
+    "dir": "short",
+    "entry_price": 1402.0,
+    "entry_time": "2026-12-29 02:00:00",
+    "entry_swrsi": 73.8678484461357
   },
   "XTQQQ/USDT|1h": {
     "dir": "short",
@@ -1338,10 +1338,10 @@
     "entry_swrsi": 20.55824442235828
   },
   "PENDLE/USDT|1h": {
-    "dir": "long",
-    "entry_price": 1.379,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 24.44608796702358
+    "dir": "short",
+    "entry_price": 1.0084,
+    "entry_time": "2026-12-29 02:00:00",
+    "entry_swrsi": 75.12770247074356
   },
   "PENGU/USDT|1h": {
     "dir": "short",
