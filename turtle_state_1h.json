@@ -24,10 +24,10 @@
     "entry_swrsi": 21.295310858713048
   },
   "DOS/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.0703,
-    "entry_time": "2026-11-28 23:00:00",
-    "entry_swrsi": 25.643374017605684
+    "dir": "short",
+    "entry_price": 0.05753,
+    "entry_time": "2026-12-30 13:00:00",
+    "entry_swrsi": 71.16551402081012
   },
   "ETHFI/USDT|1h": {
     "dir": "short",
@@ -864,10 +864,10 @@
     "entry_swrsi": 70.47701569047788
   },
   "UMA/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.3904,
-    "entry_time": "2026-09-23 21:00:00",
-    "entry_swrsi": 21.875599091608088
+    "dir": "short",
+    "entry_price": 0.2113,
+    "entry_time": "2026-12-30 13:00:00",
+    "entry_swrsi": 72.55292530648255
   },
   "CARDS/USDT|1h": {
     "dir": "short",
@@ -1482,10 +1482,10 @@
     "entry_swrsi": 20.66717958177303
   },
   "MET/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.2607,
-    "entry_time": "2026-11-14 23:00:00",
-    "entry_swrsi": 24.253254052400305
+    "dir": "short",
+    "entry_price": 0.1684,
+    "entry_time": "2026-12-30 13:00:00",
+    "entry_swrsi": 72.49457932330549
   },
   "OL/USDT|1h": {
     "dir": "short",
