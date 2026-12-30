@@ -456,10 +456,10 @@
     "entry_swrsi": 25.56546684835653
   },
   "XUSAR/USDT|1h": {
-    "dir": "short",
-    "entry_price": 8.264,
-    "entry_time": "2026-11-06 22:00:00",
-    "entry_swrsi": 74.71982147604633
+    "dir": "long",
+    "entry_price": 6.59,
+    "entry_time": "2026-12-30 19:00:00",
+    "entry_swrsi": 21.062293342345903
   },
   "YB/USDT|1h": {
     "dir": "short",
