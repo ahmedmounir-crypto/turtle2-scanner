@@ -1978,5 +1978,11 @@
     "entry_price": 178.74,
     "entry_time": "2026-12-26 00:00:00",
     "entry_swrsi": 79.40937439089132
+  },
+  "XGPRO/USDT|1d": {
+    "dir": "short",
+    "entry_price": 0.7731,
+    "entry_time": "2026-12-29 00:00:00",
+    "entry_swrsi": 71.75572528151972
   }
 }
