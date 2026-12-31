@@ -1488,10 +1488,10 @@
     "entry_swrsi": 72.49457932330549
   },
   "OL/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.005182,
-    "entry_time": "2026-09-03 15:00:00",
-    "entry_swrsi": 79.04888044944721
+    "dir": "long",
+    "entry_price": 0.002254,
+    "entry_time": "2026-12-31 21:00:00",
+    "entry_swrsi": 21.730897082791667
   },
   "BIO/USDT|1h": {
     "dir": "long",
@@ -1884,10 +1884,10 @@
     "entry_swrsi": 27.744509012187628
   },
   "XCIEN/USDT|1h": {
-    "dir": "short",
-    "entry_price": 291.98,
-    "entry_time": "2026-12-21 01:00:00",
-    "entry_swrsi": 53.22895263667988
+    "dir": "long",
+    "entry_price": 254.24,
+    "entry_time": "2026-12-31 21:00:00",
+    "entry_swrsi": 26.243327263524538
   },
   "XSMCI/USDT|1h": {
     "dir": "long",
@@ -1992,10 +1992,10 @@
     "entry_swrsi": 63.093717065311736
   },
   "XKLAC/USDT|1h": {
-    "dir": "short",
-    "entry_price": 147.74,
-    "entry_time": "2026-12-06 22:00:00",
-    "entry_swrsi": 69.7557745305285
+    "dir": "long",
+    "entry_price": 133.87,
+    "entry_time": "2026-12-31 21:00:00",
+    "entry_swrsi": 21.3702030786466
   },
   "XRIVN/USDT|1h": {
     "dir": "long",
@@ -2442,10 +2442,10 @@
     "entry_swrsi": 77.95708676393356
   },
   "XPENG/USDT|1h": {
-    "dir": "short",
-    "entry_price": 43.66,
-    "entry_time": "2026-12-19 13:00:00",
-    "entry_swrsi": 76.38258796332345
+    "dir": "long",
+    "entry_price": 36.33,
+    "entry_time": "2026-12-31 21:00:00",
+    "entry_swrsi": 30.17265813860965
   },
   "XSONY/USDT|1h": {
     "dir": "short",
