@@ -2604,10 +2604,10 @@
     "entry_swrsi": 79.73098527352234
   },
   "XCOST/USDT|1h": {
-    "dir": "short",
-    "entry_price": 1098.16,
-    "entry_time": "2026-11-27 19:00:00",
-    "entry_swrsi": 76.48731537364998
+    "dir": "long",
+    "entry_price": 1051.86,
+    "entry_time": "2027-01-01 01:00:00",
+    "entry_swrsi": 46.874758434012016
   },
   "XGS/USDT|1h": {
     "dir": "long",
