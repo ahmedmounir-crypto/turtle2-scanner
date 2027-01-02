@@ -822,10 +822,10 @@
     "entry_swrsi": 23.008190735627178
   },
   "AVNT/USDT|1h": {
-    "dir": "long",
-    "entry_price": 0.05752,
-    "entry_time": "2026-11-28 18:00:00",
-    "entry_swrsi": 22.343482153656673
+    "dir": "short",
+    "entry_price": 0.04886,
+    "entry_time": "2027-01-02 05:00:00",
+    "entry_swrsi": 79.9780751756157
   },
   "PAXG/USDT|1h": {
     "dir": "short",
@@ -1074,10 +1074,10 @@
     "entry_swrsi": 25.364276715913867
   },
   "1INCH/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.04734,
-    "entry_time": "2026-12-17 08:00:00",
-    "entry_swrsi": 76.34662065887616
+    "dir": "long",
+    "entry_price": 0.04796,
+    "entry_time": "2027-01-02 05:00:00",
+    "entry_swrsi": 20.269696821283787
   },
   "USD1/USDT|1h": {
     "dir": "long",
@@ -1272,10 +1272,10 @@
     "entry_swrsi": 72.73303986529693
   },
   "KITE/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.11886,
-    "entry_time": "2026-10-27 15:00:00",
-    "entry_swrsi": 75.7065725469903
+    "dir": "long",
+    "entry_price": 0.06071,
+    "entry_time": "2027-01-02 05:00:00",
+    "entry_swrsi": 21.190355395196246
   },
   "KSM/USDT|1h": {
     "dir": "long",
@@ -1482,10 +1482,10 @@
     "entry_swrsi": 20.66717958177303
   },
   "MET/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.1684,
-    "entry_time": "2026-12-30 13:00:00",
-    "entry_swrsi": 72.49457932330549
+    "dir": "long",
+    "entry_price": 0.1575,
+    "entry_time": "2027-01-02 05:00:00",
+    "entry_swrsi": 20.93245823373426
   },
   "OL/USDT|1h": {
     "dir": "long",
