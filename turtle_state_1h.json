@@ -702,10 +702,10 @@
     "entry_swrsi": 25.133093358608793
   },
   "BREV/USDT|1h": {
-    "dir": "short",
-    "entry_price": 0.06192,
-    "entry_time": "2026-12-24 23:00:00",
-    "entry_swrsi": 75.1651156995049
+    "dir": "long",
+    "entry_price": 0.06362,
+    "entry_time": "2027-01-01 23:00:00",
+    "entry_swrsi": 20.98258678262732
   },
   "CITY/USDT|1h": {
     "dir": "long",
@@ -2910,10 +2910,10 @@
     "entry_swrsi": 59.43173408379322
   },
   "XUSO/USDT|1h": {
-    "dir": "long",
-    "entry_price": 130.96,
-    "entry_time": "2026-12-31 00:00:00",
-    "entry_swrsi": 42.73762942943855
+    "dir": "short",
+    "entry_price": 140.61,
+    "entry_time": "2027-01-01 23:00:00",
+    "entry_swrsi": 78.50461565457954
   },
   "XSECZ/USDT|1h": {
     "dir": "short",
