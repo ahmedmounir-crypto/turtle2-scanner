@@ -1554,10 +1554,10 @@
     "entry_swrsi": 22.798269520038588
   },
   "CC/USDT|1d": {
-    "dir": "long",
-    "entry_price": 0.08571,
-    "entry_time": "2026-11-15 00:00:00",
-    "entry_swrsi": 32.589446211199075
+    "dir": "short",
+    "entry_price": 0.0994,
+    "entry_time": "2027-01-01 00:00:00",
+    "entry_swrsi": 71.6983564614371
   },
   "CHZ/USDT|1d": {
     "dir": "long",
